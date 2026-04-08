@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Fonts més creatives -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Quicksand:wght@400;500;700&display=swap" rel="stylesheet">
+<title>Elevia</title>
+
+<style>
+/* RESET */
+*{margin:0; padding:0; box-sizing:border-box;}
+body{font-family:'Quicksand',sans-serif; background:#e8f5f3; color:#222; line-height:1.6;}
+
+/* TITOLS */
+h1,h2{font-family:'Playfair Display', serif; font-weight:700; letter-spacing:1px; color:#054d44;}
+h1{font-size:90px; margin-bottom:20px; text-align:center; line-height:1.1;}
+h2{font-size:48px; margin-bottom:30px; color:#056d61;}
+
+/* CONTENIDOR */
+.container{max-width:1200px; margin:auto; padding:0 20px; text-align:center;}
+
+/* SECCIONS */
+section{padding:100px 0; position:relative;}
+
+/* HERO */
+.hero{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  position:relative;
+  overflow:hidden;
+  background: 
+  linear-gradient(135deg, rgba(181,242,230,0.75), rgba(163,217,201,0.75)),
+  url('https://i.postimg.cc/qvfxYv3H/Gemini_Generated_Image_j0f3cqj0f3cqj0f3.png') center/cover no-repeat;
+}
+
+.hero::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  backdrop-filter: blur(8px);
+}
+.hero .container{position:relative; z-index:2;}
+.hero p{font-size:24px; color:#054d44; max-width:700px; line-height:1.6;}
+
+/* IMATGES */
+.image, .step .image, .product-image{
+  width:100%; border-radius:24px; overflow:hidden; margin:20px 0; box-shadow:0 12px 30px rgba(0,0,0,0.1);
+}
+.image img, .step .image img, .product-image img{width:100%; height:auto; object-fit:cover; border-radius:24px;}
+
+/* GRIDS */
+.grid-2{display:grid; grid-template-columns: repeat(auto-fit, minmax(300px,1fr)); gap:60px; align-items:center;}
+.grid-3{display:grid; grid-template-columns: repeat(auto-fit, minmax(250px,1fr)); gap:40px;}
+
+/* BENEFICIS */
+.benefits{
+display:grid;
+grid-template-columns: repeat(3, 1fr);
+gap:50px 60px;
+max-width:950px;
+margin:40px auto 0;
+}
+.benefit{
+  background: linear-gradient(135deg,#b5f2e6,#a3d9c9);
+  color:#054d44;
+  font-weight:700;
+  font-size:18px;
+  padding:30px;
+  border-radius:32px;
+  text-align:center;
+  box-shadow:0 10px 30px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+.benefit:hover{transform: scale(1.05);}
+
+/* PASOS */
+.step-number{font-size:18px; color:#056d61; margin:10px 0;}
+.step-title{font-size:20px; font-weight:700; color:#054d44;}
+
+/* TEXTOS */
+.text{font-size:18px; max-width:600px; color:#054d44; margin:auto; line-height:1.8;}
+
+/* FINAL */
+.final p{font-size:24px; color:#056d61; max-width:700px; margin:auto; line-height:1.8;}
+
+/* ANIMACIONS SCROLL */
+.reveal{
+opacity:0;
+transform: translateY(60px);
+transition: all 1s ease;
+}
+
+.reveal.active{
+opacity:1;
+transform: translateY(0);
+}
+
+/* PARALLAX HERO */
+.hero{
+background-attachment: fixed;
+}
+
+/* HOVER 3D IMATGES */
+.image, .product-image{
+transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.image:hover, .product-image:hover{
+transform: translateY(-10px) scale(1.02);
+box-shadow:0 20px 50px rgba(0,0,0,0.15);
+}
+
+/* TÍTOL ANIMAT */
+.hero h1{
+animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-12px);}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <h1>Elevia</h1>
+    <p>Reposapeus transformable per a l’elevació de cames en l’àmbit domèstic. Modular, elegant i confortable.</p>
+  </div>
+</section>
+
+<!-- PROBLEMA -->
+<section>
+  <div class="container grid-2">
+    <div>
+      <h2>El problema</h2>
+      <p class="text">La insuficiència venosa i els edemes provoquen inflor i molèsties a les cames. Els productes existents tenen una estètica mèdica i no s’integren en l’entorn domèstic.</p>
+    </div>
+    <div class="image">
+      <img src="https://www.modernheartandvascular.com/wp-content/uploads/2022/09/AdobeStock_293667179-1-1-1024x636-1.jpeg" alt="Problema insuficiència venosa">
+    </div>
+  </div>
+</section>
+
+<!-- CONCEPTE -->
+<section style="background: #d1f0eb;">
+  <div class="container grid-2">
+    <div class="image">
+      <img src="https://i.postimg.cc/qvfxYv3H/Gemini_Generated_Image_j0f3cqj0f3cqj0f3.png" alt="Concepte Elevia">
+    </div>
+    <div>
+      <h2>El concepte</h2>
+      <p class="text">Elevia és un reposapeus modular format per dues peces independents. S'adapta al sofà o al llit sense mecanismes.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FUNCIONAMENT -->
+<section>
+  <div class="container">
+    <h2>Funcionament</h2>
+    <div class="grid-3">
+      <div class="step">
+        <div class="image"><img src="https://i.postimg.cc/8zhmVghx/Gemini_Generated_Image_u37k5bu37k5bu37k.png" alt="Pas 1"></div>
+        <div class="step-number">01</div>
+        <div class="step-title">Reposapeus configurat</div>
+      </div>
+      <div class="step">
+        <div class="image"><img src="https://i.postimg.cc/5y2CYjkj/Gemini-Generated-Image-einxeteinxeteinx.png" alt="Pas 2"></div>
+        <div class="step-number">02</div>
+        <div class="step-title">Separació de les peces</div>
+      </div>
+      <div class="step">
+        <div class="image"><img src="https://i.postimg.cc/HkQ9C1Qf/Gemini_Generated_Image_hpxvd5hpxvd5hpxv.png" alt="Pas 3"></div>
+        <div class="step-number">03</div>
+        <div class="step-title">Elevador per al llit</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTE -->
+<section style="background: #d1f0eb;">
+  <div class="container">
+    <h2>El producte</h2>
+    <div class="product-image">
+      <img src="https://i.postimg.cc/7Zgnyr3k/Gemini_Generated_Image_vazm92vazm92vazm.png" alt="Producte Elevia">
+    </div>
+  </div>
+</section>
+
+<!-- BENEFICIS -->
+<section>
+  <div class="container">
+    <h2>Beneficis</h2>
+    <div class="benefits">
+      <div class="benefit">Doble funcionalitat</div>
+      <div class="benefit">Integració domèstica</div>
+      <div class="benefit">Sistema modular</div>
+      <div class="benefit">Ús intuïtiu</div>
+      <div class="benefit">Millora circulació</div>
+      <div class="benefit">Fàcil emmagatzematge</div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section style="background: #d1f0eb;">
+  <div class="container final">
+    <h2>Elevia</h2>
+    <p>Un objecte quotidià que transforma una necessitat mèdica en una experiència de confort domèstic.</p>
+  </div>
+</section>
+<script>
+
+// SCROLL REVEAL
+const reveals = document.querySelectorAll("section");
+
+window.addEventListener("scroll", () => {
+for (let i = 0; i < reveals.length; i++) {
+const windowHeight = window.innerHeight;
+const elementTop = reveals[i].getBoundingClientRect().top;
+const elementVisible = 100;
+
+if (elementTop < windowHeight - elementVisible) {
+reveals[i].classList.add("active");
+}
+}
+});
+
+// afegim classe reveal a totes
+document.querySelectorAll("section").forEach(sec=>{
+sec.classList.add("reveal");
+});
+
+
+// PARALLAX SUAU HERO
+window.addEventListener("scroll", function(){
+const scrolled = window.scrollY;
+document.querySelector(".hero").style.backgroundPosition =
+"center " + (scrolled * 0.4) + "px";
+});
+
+
+// HOVER 3D FUNCIONAMENT
+document.querySelectorAll(".step").forEach(card=>{
+card.addEventListener("mousemove", e=>{
+const rect = card.getBoundingClientRect();
+const x = e.clientX - rect.left;
+const y = e.clientY - rect.top;
+
+const centerX = rect.width / 2;
+const centerY = rect.height / 2;
+
+const rotateX = (y - centerY) / 20;
+const rotateY = (centerX - x) / 20;
+
+card.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+});
+
+card.addEventListener("mouseleave", ()=>{
+card.style.transform = "rotateX(0) rotateY(0)";
+});
+});
+
+
+// SMOOTH SCROLL
+document.querySelectorAll('a[href^="#"]').forEach(anchor=>{
+anchor.addEventListener('click', function(e){
+e.preventDefault();
+document.querySelector(this.getAttribute('href')).scrollIntoView({
+behavior:'smooth'
+});
+});
+});
+
+</script>
+</body>
+</html>
